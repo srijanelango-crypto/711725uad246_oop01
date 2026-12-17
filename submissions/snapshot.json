@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:02:10Z",
+  "generated_at": "2026-12-17T08:03:09Z",
   "installation_id": "2c53104c-70b6-44fa-ade9-8e6e881e8827",
   "integrity_flags": [],
-  "log_head_hash": "64c839755714b22c06af0228ed82733b3dddacab2f0cc10a32b623a77a22b850",
-  "log_head_seq": 13,
-  "previous_commit": "e9a62c5bf3824f7ee188eb850a156a2fd938ac67",
-  "previous_snapshot_hash": "080ced960d88ee970d078c9c103353075c6387f08342e966131b1284dd4c30ae",
+  "log_head_hash": "ed3d191d0cdbfb52a5d22b2a00b45b904c822cb3ea8f2dd855c973edee2c9f9c",
+  "log_head_seq": 14,
+  "previous_commit": "c016df6ca20bc8655b363e42c67461e0447afe58",
+  "previous_snapshot_hash": "2991eca12ebc0feefa39ba781ba1b71728456c9075a5b94b648366144d1873e0",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "532e6e40-0fde-42bb-8681-0436b0ad02d4",
+  "snapshot_id": "c29a90fa-edf5-4b43-83dc-660ba2655c52",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -26,9 +26,12 @@
         "activities": [
           {
             "activity_id": "m1-bank-account",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m1-check-call",
@@ -142,7 +145,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 9,
+        "activities_passed": 10,
         "activities_total": 15,
         "best_assessment": null,
         "module_id": "m1-classes-objects"
@@ -644,9 +647,10 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 52
+    "xp_total": 58
   },
   "work_files": [
+    "work/m1-classes-objects/m1-bank-account.py",
     "work/m1-classes-objects/m1-fix-self.py",
     "work/m1-classes-objects/m1-rectangle.py"
   ]
